@@ -466,7 +466,8 @@
 
     max-width: 24rem!important;
 
-    padding: 2.5rem 2.25rem !important;
+    padding: 2.2rem 2rem !important;
+	margin-left: 0 !important;
 
     background: var(--card-bg);
 
@@ -486,7 +487,7 @@
 
       margin-inline-start: auto;
 
-      border-left: none;
+      border-left: auto!important;
 
       border-right: var(--hairline) solid var(--card-border);
 
@@ -549,14 +550,14 @@
 
   h2 {
 
-    font-size: clamp(1.6rem, 2.8vw, 2.3rem) !important;
+    font-size: clamp(2rem, 2.8vw, 2.3rem) !important;
 
   }
    .body-text {
 
     font-size: 0.9rem!important;
 
-    line-height: 1.65!important;
+    line-height: 1.6!important;
 
     color: white;
 
