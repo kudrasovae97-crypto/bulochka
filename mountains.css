@@ -132,7 +132,7 @@
 
     position: relative;
 
-    margin-left: -250px;
+    margin-left: 0;
 
     z-index: 999;
 
@@ -464,17 +464,17 @@
 
   .text-card {
 
-    max-width: 23.75rem;
+    max-width: 24rem!important;
 
-    padding: 2.25rem 2rem !important;
+    padding: 2.5rem 2.25rem !important;
 
     background: var(--card-bg);
 
     border-left: var(--hairline) solid var(--card-border);
 
-    backdrop-filter: blur(6px) saturate(120%);
+    backdrop-filter: blur(14px) saturate(130%)!important;
 
-    -webkit-backdrop-filter: blur(6px) saturate(120%);
+    -webkit-backdrop-filter: blur(14px) saturate(130%)!important;
 
     overflow: hidden;
 
@@ -513,15 +513,15 @@
   }
    .tag {
 
-    font-size: 0.6rem;
+    font-size: 0.7rem!important;
 
-    letter-spacing: 0.25em;
+    letter-spacing: 0.2em!important;
 
     text-transform: uppercase;
 
     color: var(--accent);
 
-    margin-block-end: 1.1rem;
+    margin-block-end: 0.9rem!important;
 
   }
 
@@ -554,13 +554,13 @@
   }
    .body-text {
 
-    font-size: 0.78rem;
+    font-size: 0.9rem!important;
 
-    line-height: 1.8;
+    line-height: 1.65!important;
 
     color: white;
 
-    margin-block-start: 1.25rem;
+    margin-block-start: 1.1rem!important;
 
   }
    .button-row {
